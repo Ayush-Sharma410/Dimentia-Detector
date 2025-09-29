@@ -1,0 +1,61 @@
+clean_text,label,filename
+Patient conversation showing normal recall. Sample 0.,0,demo_0000
+Patient conversation with hesitations and word-finding pauses. Sample 1.,1,demo_0001
+Patient conversation showing normal recall. Sample 2.,0,demo_0002
+Patient conversation with hesitations and word-finding pauses. Sample 3.,1,demo_0003
+Patient conversation showing normal recall. Sample 4.,0,demo_0004
+Patient conversation showing normal recall. Sample 5.,0,demo_0005
+Patient conversation showing normal recall. Sample 6.,0,demo_0006
+Patient conversation showing normal recall. Sample 7.,0,demo_0007
+Patient conversation with hesitations and word-finding pauses. Sample 8.,1,demo_0008
+Patient conversation with hesitations and word-finding pauses. Sample 9.,1,demo_0009
+Patient conversation showing normal recall. Sample 10.,0,demo_0010
+Patient conversation showing normal recall. Sample 11.,0,demo_0011
+Patient conversation with hesitations and word-finding pauses. Sample 12.,1,demo_0012
+Patient conversation showing normal recall. Sample 13.,0,demo_0013
+Patient conversation with hesitations and word-finding pauses. Sample 14.,1,demo_0014
+Patient conversation with hesitations and word-finding pauses. Sample 15.,1,demo_0015
+Patient conversation showing normal recall. Sample 16.,0,demo_0016
+Patient conversation showing normal recall. Sample 17.,0,demo_0017
+Patient conversation with hesitations and word-finding pauses. Sample 18.,1,demo_0018
+Patient conversation showing normal recall. Sample 19.,0,demo_0019
+Patient conversation with hesitations and word-finding pauses. Sample 20.,1,demo_0020
+Patient conversation showing normal recall. Sample 21.,0,demo_0021
+Patient conversation showing normal recall. Sample 22.,0,demo_0022
+Patient conversation with hesitations and word-finding pauses. Sample 23.,1,demo_0023
+Patient conversation with hesitations and word-finding pauses. Sample 24.,1,demo_0024
+Patient conversation showing normal recall. Sample 25.,0,demo_0025
+Patient conversation showing normal recall. Sample 26.,0,demo_0026
+Patient conversation showing normal recall. Sample 27.,0,demo_0027
+Patient conversation with hesitations and word-finding pauses. Sample 28.,1,demo_0028
+Patient conversation with hesitations and word-finding pauses. Sample 29.,1,demo_0029
+Patient conversation with hesitations and word-finding pauses. Sample 30.,1,demo_0030
+Patient conversation with hesitations and word-finding pauses. Sample 31.,1,demo_0031
+Patient conversation with hesitations and word-finding pauses. Sample 32.,1,demo_0032
+Patient conversation with hesitations and word-finding pauses. Sample 33.,1,demo_0033
+Patient conversation showing normal recall. Sample 34.,0,demo_0034
+Patient conversation with hesitations and word-finding pauses. Sample 35.,1,demo_0035
+Patient conversation showing normal recall. Sample 36.,0,demo_0036
+Patient conversation with hesitations and word-finding pauses. Sample 37.,1,demo_0037
+Patient conversation showing normal recall. Sample 38.,0,demo_0038
+Patient conversation with hesitations and word-finding pauses. Sample 39.,1,demo_0039
+Patient conversation showing normal recall. Sample 40.,0,demo_0040
+Patient conversation showing normal recall. Sample 41.,0,demo_0041
+Patient conversation with hesitations and word-finding pauses. Sample 42.,1,demo_0042
+Patient conversation with hesitations and word-finding pauses. Sample 43.,1,demo_0043
+Patient conversation with hesitations and word-finding pauses. Sample 44.,1,demo_0044
+Patient conversation showing normal recall. Sample 45.,0,demo_0045
+Patient conversation with hesitations and word-finding pauses. Sample 46.,1,demo_0046
+Patient conversation showing normal recall. Sample 47.,0,demo_0047
+Patient conversation showing normal recall. Sample 48.,0,demo_0048
+Patient conversation with hesitations and word-finding pauses. Sample 49.,1,demo_0049
+Patient conversation showing normal recall. Sample 50.,0,demo_0050
+Patient conversation showing normal recall. Sample 51.,0,demo_0051
+Patient conversation showing normal recall. Sample 52.,0,demo_0052
+Patient conversation showing normal recall. Sample 53.,0,demo_0053
+Patient conversation with hesitations and word-finding pauses. Sample 54.,1,demo_0054
+Patient conversation showing normal recall. Sample 55.,0,demo_0055
+Patient conversation with hesitations and word-finding pauses. Sample 56.,1,demo_0056
+Patient conversation with hesitations and word-finding pauses. Sample 57.,1,demo_0057
+Patient conversation with hesitations and word-finding pauses. Sample 58.,1,demo_0058
+Patient conversation showing normal recall. Sample 59.,0,demo_0059

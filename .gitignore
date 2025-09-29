@@ -120,11 +120,7 @@ Thumbs.db
 
 # Project specific
 # Data files (if they are large or contain sensitive info)
-data/
-outputs/
-*.npz
-*.csv
-*.npy
+
 
 # Model checkpoints and logs
 *.ckpt
