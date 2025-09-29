@@ -1,0 +1,44 @@
+project:
+  output_dir: outputs
+
+data:
+  text_csv: data/CHAT_full_clean_output.csv
+  audio_npz: data/untitled3_Audio_extracted_features.npz
+  label_map:
+    control: 0
+    dementia: 1
+  max_windows: 21
+
+text_model:
+  model_name: microsoft/deberta-base
+  max_length: 128
+  num_labels: 2
+  folds: 5
+  epochs: 4
+  batch_size: 16
+
+fusion_model:
+  text_dim: 768
+  audio_dim: 148     # set to your feature dimension per timestep
+  audio_timesteps: 93 # set to your per-window timesteps
+  hidden_dim: 128
+  lstm_hidden_dim: 64
+  num_classes: 2
+  attn_heads: 8
+  dropout_text: 0.1
+  dropout_audio: 0.1
+  embedding_noise: 0.0
+
+train:
+  epochs: 40
+  patience: 7
+  batch_size: 8
+  lr: 0.0001
+  weight_decay: 0.0001
+  label_smoothing: 0.1
+
+viz:
+  n_bins: 10
+  random_state: 42
+
+
